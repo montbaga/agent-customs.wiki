@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Troubleshooting: every message, and what to do">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091712"/><stop offset="55%" stop-color="#0c1d18"/><stop offset="100%" stop-color="#122a22"/></linearGradient>
+    <radialGradient id="glow-lime" cx="0.2" cy="0.25" r="0.6"><stop offset="0%" stop-color="#c8f03c" stop-opacity="0.18"/><stop offset="100%" stop-color="#c8f03c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow-red" cx="0.85" cy="0.75" r="0.45"><stop offset="0%" stop-color="#f2665a" stop-opacity="0.11"/><stop offset="100%" stop-color="#f2665a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ece4d3" stroke-opacity="0.045" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="4" y="4" width="1192" height="352" rx="20"/></clipPath>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mrz { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace; font-weight: 600; letter-spacing: .04em; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace; }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#bg)"/>
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#grid)"/>
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#glow-lime)"/>
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#glow-red)"/>
+    <rect x="52" y="44" width="200" height="30" rx="15" fill="#132d25" stroke="#c8f03c" stroke-opacity="0.38"/>
+    <circle cx="71" cy="59" r="4.5" fill="#c8f03c" class="pulse"/>
+    <text x="86" y="63" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#c8f03c">WIKI · FIX A MESSAGE</text>
+    <g transform="translate(52, 92)"><rect width="54" height="54" rx="12" fill="#091712" stroke="#c8f03c" stroke-opacity="0.55" stroke-width="1.5"/><rect x="10" y="14" width="34" height="26" rx="4" fill="none" stroke="#c8f03c" stroke-width="2.4"/><path d="M16 22l5 4.5-5 4.5M25 32h11" fill="none" stroke="#c8f03c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="122" y="134" class="sans" font-size="46" font-weight="700" letter-spacing="-1.4" fill="#ece4d3">Troubleshooting</text>
+    <text x="52" y="182" class="mrz" font-size="18" fill="#c8f03c">EVERY MESSAGE, AND WHAT TO DO<tspan fill-opacity="0.5"> &lt;&lt;</tspan></text>
+    <text x="52" y="218" class="sans" font-size="15.5" fill="#d3cbb9">Could not inspect, could not read this page, no guard yet,</text>
+    <text x="52" y="240" class="sans" font-size="15.5" fill="#d3cbb9">a broken badge or a missing AI key: the fix for each.</text>
+    <rect x="52" y="270" width="56" height="32" rx="8" fill="#132b23" stroke="#ece4d3" stroke-opacity="0.16"/><text x="80" y="290" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#ece4d3">DESK</text><rect x="120" y="270" width="139" height="32" rx="8" fill="#132b23" stroke="#ece4d3" stroke-opacity="0.16"/><text x="189.5" y="290" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#ece4d3">CHECK YOUR PAGE</text><rect x="271" y="270" width="64" height="32" rx="8" fill="#132b23" stroke="#ece4d3" stroke-opacity="0.16"/><text x="303" y="290" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#ece4d3">BADGE</text>
+    <text x="52" y="340" class="mono" font-size="11" letter-spacing="1.8" fill="#ece4d3" fill-opacity="0.32">P&lt;AGENTCUSTOMS&lt;&lt;TROUBLESHOOTING&lt;&lt;CORS&lt;&lt;BADGE&lt;&lt;KEY&lt;&lt;&lt;&lt;&lt;&lt;</text>
+    <rect x="716" y="40" width="436" height="280" rx="16" fill="#07130f" stroke="#ece4d3" stroke-opacity="0.2" stroke-width="1.2"/>
+    <rect x="716" y="40" width="436" height="38" rx="16" fill="#0e221b"/><rect x="716" y="62" width="436" height="16" fill="#0e221b"/>
+    <line x1="716" y1="78" x2="1152" y2="78" stroke="#ece4d3" stroke-opacity="0.12"/>
+    <circle cx="740" cy="59" r="4.5" fill="#f2665a" fill-opacity="0.85"/><circle cx="756" cy="59" r="4.5" fill="#e9c46a" fill-opacity="0.85"/><circle cx="772" cy="59" r="4.5" fill="#8fd1a6" fill-opacity="0.85"/>
+    <text x="792" y="63" class="mono" font-size="11.5" fill="#b7b0a0">COULD NOT INSPECT</text><text x="740" y="106" class="sans" font-size="13.5" fill="#d3cbb9">site.example answered, but it doesn't let web pages</text><text x="740" y="126" class="sans" font-size="13.5" fill="#d3cbb9">read its files (it sends no CORS header).</text><text x="740" y="164" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#c8f03c">RUN IT FROM A TERMINAL INSTEAD</text><rect x="740" y="178" width="388" height="78" rx="10" fill="#0b1a15" stroke="#ece4d3" stroke-opacity="0.14"/><text x="758" y="208" class="mono" font-size="13" fill="#ece4d3"><tspan fill="#c8f03c">$</tspan> npx -y agent-customs check</text><text x="758" y="234" class="mono" font-size="13" fill="#ece4d3">  https://site.example/agent_network</text><rect x="1066" y="268" width="62" height="28" rx="7" fill="#c8f03c"/><text x="1097" y="286.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#0c1d18">Copy</text><text x="740" y="287" class="sans" font-size="12" fill="#b7b0a0">The command line has no browser limits.</text>
+  </g>
+</svg>

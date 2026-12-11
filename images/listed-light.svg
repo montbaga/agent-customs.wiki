@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Get your site listed: a signed stamp anyone can check">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f4efe4"/><stop offset="55%" stop-color="#ece4d3"/><stop offset="100%" stop-color="#e3d8c2"/></linearGradient>
+    <radialGradient id="glow-lime" cx="0.2" cy="0.25" r="0.6"><stop offset="0%" stop-color="#c8f03c" stop-opacity="0.24"/><stop offset="100%" stop-color="#c8f03c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow-red" cx="0.85" cy="0.75" r="0.45"><stop offset="0%" stop-color="#f2665a" stop-opacity="0.11"/><stop offset="100%" stop-color="#f2665a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0c1d18" stroke-opacity="0.055" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="4" y="4" width="1192" height="352" rx="20"/></clipPath>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mrz { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace; font-weight: 600; letter-spacing: .04em; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace; }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#bg)"/>
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#grid)"/>
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#glow-lime)"/>
+    <rect x="4" y="4" width="1192" height="352" rx="20" fill="url(#glow-red)"/>
+    <rect x="52" y="44" width="200" height="30" rx="15" fill="#0c1d18"/>
+    <circle cx="71" cy="59" r="4.5" fill="#c8f03c" class="pulse"/>
+    <text x="86" y="63" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#c8f03c">WIKI · SIGNED STAMPS</text>
+    <g transform="translate(52, 92)"><rect width="54" height="54" rx="12" fill="#0c1d18"/><circle cx="27" cy="23" r="11" fill="none" stroke="#c8f03c" stroke-width="2.4"/><path d="M22 23.5l3.5 3.5 6.5-7" fill="none" stroke="#c8f03c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 32l-3 12 5-2.5 3 4M33 32l3 12-5-2.5-3 4" fill="none" stroke="#c8f03c" stroke-width="2.2" stroke-linejoin="round"/></g>
+    <text x="122" y="134" class="sans" font-size="46" font-weight="700" letter-spacing="-1.4" fill="#0c1d18">Get your site listed</text>
+    <text x="52" y="182" class="mrz" font-size="18" fill="#2d6606">A STAMP ANYONE CAN CHECK<tspan fill-opacity="0.5"> &lt;&lt;</tspan></text>
+    <text x="52" y="218" class="sans" font-size="15.5" fill="#233730">Cleared sites get a signed stamp and a badge,</text>
+    <text x="52" y="240" class="sans" font-size="15.5" fill="#233730">renewed every month by a robot.</text>
+    <rect x="52" y="270" width="116" height="32" rx="8" fill="#0c1d18" fill-opacity="0.08" stroke="#0c1d18" stroke-opacity="0.22"/><text x="110" y="290" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0c1d18">ES256 SIGNED</text><rect x="180" y="270" width="79" height="32" rx="8" fill="#0c1d18" fill-opacity="0.08" stroke="#0c1d18" stroke-opacity="0.22"/><text x="219.5" y="290" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0c1d18">35 DAYS</text><rect x="271" y="270" width="116" height="32" rx="8" fill="#0c1d18" fill-opacity="0.08" stroke="#0c1d18" stroke-opacity="0.22"/><text x="329" y="290" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0c1d18">AUTO RENEWED</text>
+    <text x="52" y="340" class="mono" font-size="11" letter-spacing="1.8" fill="#0c1d18" fill-opacity="0.38">P&lt;AGENTCUSTOMS&lt;&lt;LISTING&lt;&lt;SIGNED&lt;&lt;STAMP&lt;&lt;BADGE&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
+    <rect x="716" y="40" width="436" height="280" rx="16" fill="#07130f" stroke="#ece4d3" stroke-opacity="0.2" stroke-width="1.2"/>
+    <rect x="716" y="40" width="436" height="38" rx="16" fill="#0e221b"/><rect x="716" y="62" width="436" height="16" fill="#0e221b"/>
+    <line x1="716" y1="78" x2="1152" y2="78" stroke="#ece4d3" stroke-opacity="0.12"/>
+    <circle cx="740" cy="59" r="4.5" fill="#f2665a" fill-opacity="0.85"/><circle cx="756" cy="59" r="4.5" fill="#e9c46a" fill-opacity="0.85"/><circle cx="772" cy="59" r="4.5" fill="#8fd1a6" fill-opacity="0.85"/>
+    <text x="792" y="63" class="mono" font-size="11.5" fill="#b7b0a0">SIGNED STAMP</text><text x="740" y="108" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#b7b0a0">SITE</text><text x="850" y="108" class="sans" font-size="14" fill="#ece4d3">your-site.example</text><line x1="740" y1="121" x2="1128" y2="121" stroke="#ece4d3" stroke-opacity="0.08"/><text x="740" y="142" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#b7b0a0">SIGNATURE</text><text x="850" y="142" class="sans" font-size="14" fill="#8fd1a6">ES256, verified</text><line x1="740" y1="155" x2="1128" y2="155" stroke="#ece4d3" stroke-opacity="0.08"/><text x="740" y="176" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#b7b0a0">VALID FOR</text><text x="850" y="176" class="sans" font-size="14" fill="#ece4d3">35 days</text><line x1="740" y1="189" x2="1128" y2="189" stroke="#ece4d3" stroke-opacity="0.08"/><text x="740" y="210" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#b7b0a0">RENEWED</text><text x="850" y="210" class="sans" font-size="14" fill="#ece4d3">every month, by a robot</text><line x1="740" y1="223" x2="1128" y2="223" stroke="#ece4d3" stroke-opacity="0.08"/><g transform="rotate(-4 800 275)"><rect x="740" y="258" width="120" height="34" rx="6" fill="#c8f03c" fill-opacity="0.08" stroke="#c8f03c" stroke-width="2"/><rect x="744" y="262" width="112" height="26" rx="4" fill="none" stroke="#c8f03c" stroke-opacity="0.45"/><text x="800" y="280" text-anchor="middle" class="mrz" font-size="13" letter-spacing="1.6" fill="#c8f03c">CLEARED</text></g><g transform="translate(1078 262)"><circle r="36" fill="none" stroke="#c8f03c" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="3 4"/><circle r="27" fill="#c8f03c" fill-opacity="0.08" stroke="#c8f03c" stroke-width="1.6"/><path d="M-8 -1l4 4 8-9" fill="none" stroke="#c8f03c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>
